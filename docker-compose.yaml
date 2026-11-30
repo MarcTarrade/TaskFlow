@@ -1,0 +1,10 @@
+services:
+  postgres-db:
+    image: postgres:19.0
+    container_name: postgres-db
+    ports:  
+     - "5432:5432"
+    environment:
+      - POSTGRES_USER=<DB_USER>
+      - POSTGRES_PASSWORD=<DB_PASSWORD>
+      - POSTGRES_DB=taskflow
